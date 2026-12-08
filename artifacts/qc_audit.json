@@ -1,0 +1,26 @@
+{
+  "n_recordings": 2828,
+  "n_stn": 2457,
+  "n_snr": 371,
+  "imbalance_ratio_stn_to_snr": 6.623,
+  "n_patients_total": 83,
+  "n_patients_with_snr": 78,
+  "n_trajectories_total": 467,
+  "n_ordered_border_trajectories": 231,
+  "simultaneous_electrodes_per_depth": {
+    "1": 462,
+    "2": 430,
+    "3": 502
+  },
+  "duration_s_min": 4.001,
+  "duration_s_median": 10.0,
+  "duration_s_max": 10.0,
+  "n_right_padded_recordings": 1122,
+  "n_nonfinite_recordings": 0,
+  "clipping_recordings_any": 2258,
+  "clipping_recordings_gt_0p5pct": 71,
+  "clipping_frac_median": 0.0001250178622463561,
+  "clipping_frac_max": 0.034975,
+  "exact_md5_duplicate_groups": 0,
+  "cross_patient_md5_duplicates": 0
+}

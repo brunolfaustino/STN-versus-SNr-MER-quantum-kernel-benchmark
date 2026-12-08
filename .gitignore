@@ -1,0 +1,11 @@
+/.cursor
+/paper
+
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw recordings exceed GitHub's 100 MB per-file limit.
+raw_all_stn.npz
+raw_all_snr.npz

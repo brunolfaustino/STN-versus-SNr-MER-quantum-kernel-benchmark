@@ -1,0 +1,51 @@
+{
+  "backend": "lightning.qubit",
+  "diff_method": "adjoint",
+  "max_state_infidelity_after_bit_reversal": 2.220446049250313e-15,
+  "max_abs_z_gap": 1.6653345369377348e-15,
+  "max_abs_theta_grad_gap": 5.551115123125783e-17,
+  "checks": [
+    {
+      "n": 4,
+      "encoding": "z",
+      "infidelity": 1.7763568394002505e-15,
+      "z_gap": 3.885780586188048e-16,
+      "grad_gap": 1.271227047239254e-17
+    },
+    {
+      "n": 4,
+      "encoding": "zz",
+      "infidelity": 1.5543122344752192e-15,
+      "z_gap": 4.718447854656915e-16,
+      "grad_gap": 6.938893903907228e-18
+    },
+    {
+      "n": 4,
+      "encoding": "multi",
+      "infidelity": -1.7763568394002505e-15,
+      "z_gap": 1.1102230246251565e-15,
+      "grad_gap": 2.0816681711721685e-17
+    },
+    {
+      "n": 8,
+      "encoding": "z",
+      "infidelity": 2.220446049250313e-15,
+      "z_gap": 2.2898349882893854e-16,
+      "grad_gap": 1.6479873021779667e-17
+    },
+    {
+      "n": 8,
+      "encoding": "zz",
+      "infidelity": 1.9984014443252818e-15,
+      "z_gap": 4.0939474033052647e-16,
+      "grad_gap": 5.551115123125783e-17
+    },
+    {
+      "n": 8,
+      "encoding": "multi",
+      "infidelity": -1.7763568394002505e-15,
+      "z_gap": 1.6653345369377348e-15,
+      "grad_gap": 3.469446951953614e-17
+    }
+  ]
+}

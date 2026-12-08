@@ -1,0 +1,42 @@
+{
+  "cross_cells": [
+    {
+      "view": "pca4",
+      "encoding": "z",
+      "optimizer": "adam"
+    },
+    {
+      "view": "pca4",
+      "encoding": "multi",
+      "optimizer": "adam"
+    }
+  ],
+  "eight_qubit": {
+    "views": [
+      "phys8",
+      "pca8"
+    ],
+    "encoding": "z",
+    "optimizer": "adam",
+    "device": "lightning.qubit",
+    "diff_method": "adjoint"
+  },
+  "alignment": {
+    "views": [
+      "phys4",
+      "phys8",
+      "pca4",
+      "pca8"
+    ],
+    "alphas": [
+      0.05,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "family": "zz",
+    "reps": 2,
+    "rows": "outer training set only"
+  },
+  "note": "E2 stage 2 stayed closed. The 8-qubit run is this portability check."
+}

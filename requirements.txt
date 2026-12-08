@@ -1,0 +1,14 @@
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn>=1.4
+xgboost
+qiskit>=1.0
+pennylane>=0.45
+pennylane-lightning>=0.45
+pywavelets
+matplotlib
+seaborn
+statsmodels
+pytest
